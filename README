@@ -1,0 +1,28 @@
+# Simon Game 🎮
+
+A fun and interactive Simon Game built using HTML, CSS, and JavaScript.
+
+## About the Project
+The Simon Game is a memory-based game where players must remember and repeat an increasingly complex sequence of colors. The game tests concentration and memory skills.
+
+## Features
+- Interactive gameplay
+- Color and sound effects
+- Increasing difficulty levels
+- Responsive design
+- Simple and user-friendly interface
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## How to Play
+1. Press any key to start the game.
+2. Watch the sequence shown by the game.
+3. Repeat the sequence by clicking the buttons in the correct order.
+4. The sequence gets longer with each level.
+5. The game ends if you make a mistake.
+
+## Author
+Shakshi kumari

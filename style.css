@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+body{
+text-align: center;
+}
+.box-container{
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+margin: 0.6rem 0;
+/* gap: 1.2rem; */
+}
+.line1,.line2{
+display: flex;
+flex-direction: column;
+/* gap: 1.2rem; */
+
+}
+.btn{
+    margin: 0.8rem;
+    height: 200px;
+    width: 200px;
+    border: 5px solid black;
+    border-radius: 20%;
+
+}
+.red{
+  background-color: #D55075;
+
+}
+.yellow{
+ background-color: #58A0B9;
+}
+.green{
+ background-color: #FA903B;
+}
+.purple{
+ background-color: #7794F8;
+}
+.flash{
+    background-color: white;
+}
